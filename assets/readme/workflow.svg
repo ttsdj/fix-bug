@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">fix-bug 七步流程</title>
+  <desc id="desc">七个步骤按顺序排列：复现、根因、失败测试、最小修复、验证、回归、关闭。前三步为空心节点，后四步为实心节点。</desc>
+
+  <rect width="1200" height="240" rx="20" fill="#FBFAF6"/>
+
+  <!-- 连接线 -->
+  <line x1="176" y1="110" x2="274" y2="110" stroke="#DCD7C8" stroke-width="2"/>
+  <line x1="326" y1="110" x2="424" y2="110" stroke="#DCD7C8" stroke-width="2"/>
+  <line x1="476" y1="110" x2="574" y2="110" stroke="#DCD7C8" stroke-width="2"/>
+  <line x1="626" y1="110" x2="724" y2="110" stroke="#DCD7C8" stroke-width="2"/>
+  <line x1="776" y1="110" x2="874" y2="110" stroke="#DCD7C8" stroke-width="2"/>
+  <line x1="926" y1="110" x2="1024" y2="110" stroke="#DCD7C8" stroke-width="2"/>
+
+  <!-- 01 复现 -->
+  <circle cx="150" cy="110" r="26" fill="#FFFFFF" stroke="#B8B2A0" stroke-width="2"/>
+  <text x="150" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#6E6857">01</text>
+  <text x="150" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">复现</text>
+
+  <!-- 02 根因 -->
+  <circle cx="300" cy="110" r="26" fill="#FFFFFF" stroke="#B8B2A0" stroke-width="2"/>
+  <text x="300" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#6E6857">02</text>
+  <text x="300" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">根因</text>
+
+  <!-- 03 失败测试 -->
+  <circle cx="450" cy="110" r="26" fill="#FFFFFF" stroke="#B8B2A0" stroke-width="2"/>
+  <text x="450" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#6E6857">03</text>
+  <text x="450" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">失败测试</text>
+
+  <!-- 04 最小修复 -->
+  <circle cx="600" cy="110" r="26" fill="#3E6B4F" stroke="#3E6B4F" stroke-width="2"/>
+  <text x="600" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#FFFFFF">04</text>
+  <text x="600" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">最小修复</text>
+
+  <!-- 05 验证 -->
+  <circle cx="750" cy="110" r="26" fill="#3E6B4F" stroke="#3E6B4F" stroke-width="2"/>
+  <text x="750" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#FFFFFF">05</text>
+  <text x="750" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">验证</text>
+
+  <!-- 06 回归 -->
+  <circle cx="900" cy="110" r="26" fill="#3E6B4F" stroke="#3E6B4F" stroke-width="2"/>
+  <text x="900" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#FFFFFF">06</text>
+  <text x="900" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">回归</text>
+
+  <!-- 07 关闭 -->
+  <circle cx="1050" cy="110" r="26" fill="#3E6B4F" stroke="#3E6B4F" stroke-width="2"/>
+  <text x="1050" y="110" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#FFFFFF">07</text>
+  <text x="1050" y="170" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1C1A16">关闭</text>
+</svg>

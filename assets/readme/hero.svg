@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">fix-bug — 修 bug 的固定流程</title>
+  <desc id="desc">居中标题：fix-bug，下方一行流程说明，复现、定位、修复、验证、关闭。</desc>
+
+  <rect width="1200" height="300" rx="20" fill="#FBFAF6"/>
+
+  <text x="600" y="74" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" letter-spacing="4" fill="#8A8573">CLAUDE CODE SKILL</text>
+  <text x="600" y="162" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="66" font-weight="700" fill="#1C1A16">fix-bug</text>
+  <text x="600" y="218" text-anchor="middle" font-family="'Inter', 'Source Han Sans SC', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#6E6857">一个修 bug 的固定流程：复现 → 定位 → 修复 → 验证 → 关闭</text>
+  <line x1="540" y1="258" x2="660" y2="258" stroke="#DCD7C8" stroke-width="1.5"/>
+</svg>
